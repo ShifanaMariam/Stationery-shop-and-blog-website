@@ -1,0 +1,145 @@
+
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    }
+#blog-container{
+    display:flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding:8vw
+}
+#blog-container .blogs{
+    width:60%
+}   
+
+#blog-container .blogs img{
+    width:100%;
+    border-radius: 19px;
+}
+
+#blog-container .blogs .post{
+    padding-bottom: 60px;
+}
+#blog-container .blogs .post h3{
+    color:#293038;
+    padding:15px 0px 10px 0 ;
+ }
+ #blog-container .blogs .post p{
+    color:#757373;
+    padding-bottom: 20px;
+ }
+
+
+#blog-container .blogs .post a{
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 13px 35px ;
+    background-color: rgb(5, 5, 68);
+    color:white;
+    border-radius: 5px;
+    font-weight: 600;
+}
+#blog-container .cate{
+    width:30%
+}
+#blog-container .cate h2{
+
+    padding-bottom: 7px;
+}
+
+#blog-container .cate a{
+    text-decoration: none;
+    color:#757373;
+    font-weight:500;
+    line-height:45px;
+}
+#home {
+    background-image: linear-gradient(rgb(244, 244, 126),rgb(10, 10, 1));
+    width: 100%;
+    height:30vh;
+    background-size:cover;
+    background-position:center;
+   
+   }
+#blog-container .blogpost {
+    width:60%;
+    margin:0 auto;
+} 
+#blog-container .blogpost p{
+    text-align: justify;
+    padding-bottom: 60px ;
+}
+/* styles.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+.blog-post {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.comments-section {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.comments-section h2 {
+    margin-top: 0;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.comment {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+
+.comment p {
+    margin: 0;
+}
+
+.comment .buttons {
+    margin-top: 5px;
+}
+
+.comment .approve, .comment .delete {
+    cursor: pointer;
+    color: #007bff;
+    margin-right: 10px;
+}
+

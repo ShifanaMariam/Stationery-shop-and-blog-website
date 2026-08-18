@@ -1,0 +1,8 @@
+.offer{
+    background:radial-gradient(#fff,#ffd6d6);
+    margin-top:80px;
+    padding: 30px 0;
+}
+.offer:hover{
+    background: rgba(107, 205, 235, 0.7);
+}

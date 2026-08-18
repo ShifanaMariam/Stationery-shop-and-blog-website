@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STATIONARY THINGS</title>
+    <link rel="stylesheet" href="shop.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.2/css/fontawesome.min.css">
+    <style>
+        /* Custom styles for the success message box */
+        #successMessage {
+            display: none;
+            text-align: center;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #e6ffe6;
+            border: 2px solid #33cc33;
+            color: #006600;
+            border-radius: 5px;
+        }
+        
+        .order_btn {
+            padding: 10px 0;
+            background: #e87026;
+            color: #fff;
+            width: 40%;
+            text-align: center;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .order_btn:hover {
+            background: #c35f1c;
+        }
+    </style>
+</head>
+<body>
+    <div class="order" id="order">
+        <h1><span>ORDER</span>NOW</h1>
+        <div class="order_main">
+            <div class="order_image">
+                <img src="shop.webp" alt="Shop Image">
+            </div>
+            <form id="orderForm">
+                <div class="input">
+                    <p>NAME</p>
+                    <input type="text" id="name" placeholder="Your name" required>
+                </div>
+                <div class="input">
+                    <p>EMAIL</p>
+                    <input type="email" id="email" placeholder="Your email" required>
+                </div>
+                <div class="input">
+                    <p>THING NAME</p>
+                    <input type="text" id="thingName" placeholder="Thing's name" required>
+                </div>
+                <div class="input">
+                    <p>HOW MANY</p>
+                    <input type="number" id="quantity" placeholder="How many" required>
+                </div>
+                <div class="input">
+                    <p>ADDRESS</p>
+                    <input id="address" placeholder="Your address" required>
+                </div>
+                <button type="submit" class="order_btn">Order Now</button>
+                <br>
+                <a href="contact.html"class="btn"> CONTACT &#8594;</a>
+            </form>
+        </div>
+    </div>
+
+    <!-- Message box that will appear after the order -->
+    <div id="successMessage">
+        <h2>Order successfully placed!</h2>
+        <p id="orderDetails"></p>
+    </div>
+
+    <script>
+        document.getElementById('orderForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevents form from refreshing the page
+
+            // Get form values
+            const thingName = document.getElementById('thingName').value;
+            const quantity = document.getElementById('quantity').value;
+
+            // Construct the success message
+            const successMessage = `You have ordered ${quantity} unit(s) of ${thingName}.`;
+
+            // Show the success message
+            document.getElementById('successMessage').style.display = 'block'; // Show success message
+            document.getElementById('orderDetails').innerText = successMessage;
+
+            // Optionally hide the form after order is placed
+            document.getElementById('orderForm').reset(); // Reset the form fields
+        });
+    </script>
+</body>
+</html>

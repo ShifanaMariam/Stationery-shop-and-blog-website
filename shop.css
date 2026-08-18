@@ -1,0 +1,80 @@
+.order h1 {
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    color:#000;
+    font-size: 55px;
+}
+.order h1 span{
+    color:#f32206;
+    margin-right: 15px;
+    font-family: mv boli;
+}
+.order h1 span::after{
+    content:'';
+    width:100%;
+    height:2px;
+    background:#da5e25;
+    display: block;
+    position: relative;
+    bottom:15px;
+}
+.order .order_main{
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+}
+.order .order_main .order_image img{
+    width:600px;
+}
+.order .order_main form{
+    display:grid;
+    grid-template-column: 1fr 1fr;
+    grid-gap:0 10px ;
+}
+.order .order_main form .input p{
+    line-height: 25px;
+
+}
+.order .order_main form .input {
+    margin: 5px;
+}
+.order .order_main form .input input{
+    width: 300px;
+    height:35px;
+    padding:0 10px;
+    border:2px solid #cccccc;
+    background:#eeeeee;
+    outline:none;
+    border-radius:3px;
+}
+.order .order_main form .input input:focus{
+    border:2px solid #c13016;
+}
+.order .order_main form .order_btn {
+    padding: 10px 0;
+    background: #e87026;
+    color: #fff;
+    width: 40%;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.order:hover{
+    background: rgba(240, 172, 138, 0.7);
+}
+.btn {
+        padding: 10px 0;
+        background: #e87026;
+        border: 2px solid #090909;
+        color: #fff;
+        width: 40%;
+        text-align: center;
+        margin-top: 20px;
+        cursor: pointer;
+}
+
+.btn:hover {
+    background: #c35f1c;
+}
+

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+    <script>
+        // Set up global styles for the page using JavaScript (including background image)
+        document.body.style.backgroundImage = "url('bi4.jpg')";
+        document.body.style.backgroundSize = "cover";
+        document.body.style.backgroundPosition = "center";
+        document.body.style.fontFamily = "Arial, sans-serif";
+        document.body.style.margin = 0;
+        document.body.style.padding = 0;
+
+        // Create the main container
+        let container = document.createElement('div');
+        container.style.width = '50%';
+        container.style.margin = '120px auto';
+        container.style.borderRadius = "40px";
+        container.style.backgroundColor = '#D3D3D3';
+        container.style.padding = '30px';
+        container.style.border = '1px solid #ddd';
+        container.style.boxShadow = '0 0 10px rgba(0, 0, 0, 0.1)';
+        document.body.appendChild(container);
+
+        // Create a title for login and signup
+        let heading = document.createElement('h2');
+        heading.textContent = 'Login Page';
+        heading.style.textAlign = 'center';
+        container.appendChild(heading);
+
+        // Create the toggle link to switch between login and sign-up
+        let toggleLink = document.createElement('p');
+        toggleLink.style.textAlign = 'center';
+        container.appendChild(toggleLink);
+
+        let toggleAnchor = document.createElement('a');
+        toggleAnchor.href = '#';
+        toggleAnchor.textContent = 'Don\'t have an account? Sign Up';
+        toggleAnchor.id = 'toggle-link';
+        toggleLink.appendChild(toggleAnchor);
+
+        // Create the login form
+        let loginForm = document.createElement('form');
+        loginForm.id = 'login-form';
+        container.appendChild(loginForm);
+
+        // Create email label and input for login
+        let emailLabel = document.createElement('label');
+        emailLabel.textContent = 'Email:';
+        loginForm.appendChild(emailLabel);
+
+        let emailInput = document.createElement('input');
+        emailInput.type = 'email';
+        emailInput.id = 'email';
+        emailInput.name = 'email';
+        emailInput.required = true;
+        emailInput.style.width = '100%';
+        emailInput.style.height = '40px';
+        emailInput.style.marginBottom = '20px';
+        emailInput.style.padding = '10px';
+        emailInput.style.border = '1px solid #ccc';
+        loginForm.appendChild(emailInput);
+
+        // Create password label and input for login
+        let passwordLabel = document.createElement('label');
+        passwordLabel.textContent = 'Password:';
+        loginForm.appendChild(passwordLabel);
+
+        let passwordInput = document.createElement('input');
+        passwordInput.type = 'password';
+        passwordInput.id = 'password';
+        passwordInput.name = 'password';
+        passwordInput.required = true;
+        passwordInput.style.width = '100%';
+        passwordInput.style.height = '40px';
+        passwordInput.style.marginBottom = '20px';
+        passwordInput.style.padding = '10px';
+        passwordInput.style.border = '1px solid #ccc';
+        loginForm.appendChild(passwordInput);
+
+        // Create a login button
+        let loginButton = document.createElement('button');
+        loginButton.textContent = 'Login';
+        loginButton.id = 'login-btn';
+        loginButton.style.width = '100%';
+        loginButton.style.height = '40px';
+        loginButton.style.backgroundColor = '#4CAF50';
+        loginButton.style.color = '#fff';
+        loginButton.style.padding = '10px';
+        loginButton.style.border = 'none';
+        loginButton.style.borderRadius = '5px';
+        loginButton.style.cursor = 'pointer';
+        loginForm.appendChild(loginButton);
+
+        // Error message paragraph for login
+        let errorMessage = document.createElement('p');
+        errorMessage.id = 'error-message';
+        errorMessage.style.color = 'red';
+        loginForm.appendChild(errorMessage);
+
+        // Sign Up form (hidden by default)
+        let signupForm = document.createElement('form');
+        signupForm.id = 'signup-form';
+        signupForm.style.display = 'none'; // Hidden initially
+        container.appendChild(signupForm);
+
+        // Create name label and input for sign up
+        let nameLabel = document.createElement('label');
+        nameLabel.textContent = 'Name:';
+        signupForm.appendChild(nameLabel);
+
+        let nameInput = document.createElement('input');
+        nameInput.type = 'text';
+        nameInput.id = 'name';
+        nameInput.name = 'name';
+        nameInput.required = true;
+        nameInput.style.width = '100%';
+        nameInput.style.height = '40px';
+        nameInput.style.marginBottom = '20px';
+        nameInput.style.padding = '10px';
+        nameInput.style.border = '1px solid #ccc';
+        signupForm.appendChild(nameInput);
+
+        // Create email label and input for sign up
+        let signupEmailLabel = document.createElement('label');
+        signupEmailLabel.textContent = 'Email:';
+        signupForm.appendChild(signupEmailLabel);
+
+        let signupEmailInput = document.createElement('input');
+        signupEmailInput.type = 'email';
+        signupEmailInput.id = 'signup-email';
+        signupEmailInput.name = 'email';
+        signupEmailInput.required = true;
+        signupEmailInput.style.width = '100%';
+        signupEmailInput.style.height = '40px';
+        signupEmailInput.style.marginBottom = '20px';
+        signupEmailInput.style.padding = '10px';
+        signupEmailInput.style.border = '1px solid #ccc';
+        signupForm.appendChild(signupEmailInput);
+
+        // Create password label and input for sign up
+        let signupPasswordLabel = document.createElement('label');
+        signupPasswordLabel.textContent = 'Password:';
+        signupForm.appendChild(signupPasswordLabel);
+
+        let signupPasswordInput = document.createElement('input');
+        signupPasswordInput.type = 'password';
+        signupPasswordInput.id = 'signup-password';
+        signupPasswordInput.name = 'password';
+        signupPasswordInput.required = true;
+        signupPasswordInput.style.width = '100%';
+        signupPasswordInput.style.height = '40px';
+        signupPasswordInput.style.marginBottom = '20px';
+        signupPasswordInput.style.padding = '10px';
+        signupPasswordInput.style.border = '1px solid #ccc';
+        signupForm.appendChild(signupPasswordInput);
+
+        // Confirm password field for sign up
+        let confirmPasswordLabel = document.createElement('label');
+        confirmPasswordLabel.textContent = 'Confirm Password:';
+        signupForm.appendChild(confirmPasswordLabel);
+
+        let confirmPasswordInput = document.createElement('input');
+        confirmPasswordInput.type = 'password';
+        confirmPasswordInput.id = 'confirm-password';
+        confirmPasswordInput.name = 'confirm-password';
+        confirmPasswordInput.required = true;
+        confirmPasswordInput.style.width = '100%';
+        confirmPasswordInput.style.height = '40px';
+        confirmPasswordInput.style.marginBottom = '20px';
+        confirmPasswordInput.style.padding = '10px';
+        confirmPasswordInput.style.border = '1px solid #ccc';
+        signupForm.appendChild(confirmPasswordInput);
+
+        // Create sign up button
+        let signupButton = document.createElement('button');
+        signupButton.textContent = 'Sign Up';
+        signupButton.id = 'signup-btn';
+        signupButton.style.width = '100%';
+        signupButton.style.height = '40px';
+        signupButton.style.backgroundColor = '#4CAF50';
+        signupButton.style.color = '#fff';
+        signupButton.style.padding = '10px';
+        signupButton.style.border = 'none';
+        signupButton.style.borderRadius = '5px';
+        signupButton.style.cursor = 'pointer';
+        signupForm.appendChild(signupButton);
+
+        // Function to toggle between login and signup forms
+        function toggleForms() {
+            if (signupForm.style.display === 'none') {
+                signupForm.style.display = 'block';
+                loginForm.style.display = 'none';
+                heading.textContent = 'Sign Up Page';
+                toggleAnchor.textContent = 'Already have an account? Login';
+            } else {
+                signupForm.style.display = 'none';
+                loginForm.style.display = 'block';
+                heading.textContent = 'Login Page';
+                toggleAnchor.textContent = 'Don\'t have an account? Sign Up';
+            }
+        }
+
+        // Attach event listener to toggle link
+        toggleAnchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            toggleForms();
+        });
+
+        // Email validation function
+        function validateEmail(email) {
+            let re = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            return re.test(email);
+        }
+
+        // Login button click handler
+        loginButton.addEventListener('click', function (e) {
+            e.preventDefault();
+            let email = emailInput.value;
+            let password = passwordInput.value;
+
+            if (!validateEmail(email)) {
+                errorMessage.textContent = "Please enter a valid email.";
+            } else if (password === "") {
+                errorMessage.textContent = "Please enter your password.";
+            } else {
+                errorMessage.textContent = "";
+                alert("Login successful!"); // Simulate login
+                // Handle login process
+            }
+        });
+
+        // Sign Up button click handler
+        signupButton.addEventListener('click', function (e) {
+            e.preventDefault();
+            let email = signupEmailInput.value;
+            let password = signupPasswordInput.value;
+            let confirmPassword = confirmPasswordInput.value;
+
+            if (!validateEmail(email)) {
+                errorMessage.textContent = "Please enter a valid email.";
+            } else if (password !== confirmPassword) {
+                errorMessage.textContent = "Passwords do not match.";
+            } else {
+                errorMessage.textContent = "";
+                alert("Sign Up successful!"); // Simulate sign-up
+                // Handle sign-up process
+            }
+        });
+		// Login button click handler
+loginButton.addEventListener('click', function (e) {
+    e.preventDefault();
+    let email = emailInput.value;
+    let password = passwordInput.value;
+
+    if (!validateEmail(email)) {
+        errorMessage.textContent = "Please enter a valid email.";
+    } else if (password === "") {
+        errorMessage.textContent = "Please enter your password.";
+    } else {
+        errorMessage.textContent = "";
+        if (confirm("Login successful! Do you want to continue to the homepage?")) {
+            window.location.href = 'index.html'; // Redirect to index.html
+        }
+    }
+});
+
+    </script>
+</body>
+</html>
